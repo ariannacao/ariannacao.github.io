@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Arianna Cao</title>
+    <meta name="author" content="Arianna Cao">
+    <meta name="description" content="Arianna Cao — CS undergraduate and ICME coterm at Stanford.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Arianna Cao</h1>
+          <p>
+            Hi! I'm a senior studying computer science and first year masters student in
+            Computational and Mathematical Engineering (ICME) at Stanford.
+          </p>
+          <p>
+            I'm interested in how neural networks learn structure rather than memorize, especially from limited data. 
+            My past research used causal interventions to study how language models decide between context and memorized knowledge. 
+            More recently, I'm curious about which inductive biases survive scaling, and 
+             how models learn language and physical abstractions in the constrained data regime. 
+          </p>
+        </div>
+        <div class="bio-photo">
+          <img src="photo.jpg" alt="Arianna Cao">
+          <p class="bio-links">
+            <a href="mailto:carianna@stanford.edu">Email</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user=nrtpqwYAAAAJ&amp;hl=en">Scholar</a>
+          </p>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+      </section>
+
+      <!-- To add a thumbnail to a paper: remove "no-media" from its class, save a 160x160 image
+           in images/, and add before paper-info:
+           <div class="paper-media"><img src="images/NAME.jpg" alt="" width="160" height="160"></div> -->
+      <section class="papers">
+        <article class="paper no-media">
+          <div class="paper-info">
+            <a href="https://arxiv.org/abs/2609.00753" class="papertitle">How Do Language Models Choose Between Context and Memory?</a>
+            <div class="paper-authors">Benjamin Shih, John Winnicki, <strong>Arianna Cao</strong></div>
+            <div class="paper-venue"><em>NeurIPS Workshop on Interpretability as a Science</em>, 2026</div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2609.00753">arXiv</a> / <a href="https://arxiv.org/pdf/2609.00753">PDF</a></div>
+            <p class="paper-desc">A contextual claim's authority is internally represented in the residual stream. We 
+              show that not only can we causally steer the model along this activation direction, but models also use it naturally.
+              Across contextual tasks, the direction transfers poorly, but inserting the activation value along 
+              the target task's direction transfers well.</p>
+          </div>
+        </article>
+
+        <article class="paper no-media">
+          <div class="paper-info">
+            <a href="https://ieeexplore.ieee.org/document/11794703" class="papertitle">AiSense: A Hierarchical Multi-Robot Framework for Infrastructure Inspection and Digital Twin Reconstruction Using Complementary Ceiling-Walking Vehicles</a>
+            <div class="paper-authors">Aidan Cao, <strong>Arianna Cao</strong></div>
+            <div class="paper-venue"><em>IEEE IEMCON</em>, 2026</div>
+            <div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11794703">IEEE Xplore</a></div>
+            <p class="paper-desc">
+              A dual-robot system for bridge inspection. An aerial robot flags corrosion with a 
+              fine-tuned YOLO detector, and a magnetic ceiling-walking robot takes RGB-D scans for digital twin reconstruction.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Miscellaneous</h2>
+        <p>I like to fence, read, watch movies, and explore new restaurants.</p>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Website layout by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron.</a>
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
